@@ -1,0 +1,36 @@
+# Окружение
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Логи
+*.log
+
+# PDF и тестовые изображения
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# Временные файлы
+*.tmp
+*.bak
+
+# Firecrawl
+.firecrawl/
+
+# IDE
+.idea/
+.vscode/
